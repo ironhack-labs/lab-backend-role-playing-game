@@ -4,6 +4,8 @@
 
 Juego de rol por turnos construido desde cero con **Node.js** y **Express**. Los personajes se crean, combaten entre sí y sus datos persisten en disco — sin base de datos, solo el módulo `fs` de Node.
 
+Screenshot de la interfaz gráfica:
+![Screenshot de la App](https://raw.githubusercontent.com/MARCOMON94/lab-backend-role-playing-game-Grupo-2/refs/heads/main/rpg-backend/src/screenshot-app.png)
 ---
 
 ## ¿Qué hemos construido?
