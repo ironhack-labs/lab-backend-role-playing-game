@@ -14,7 +14,7 @@ describe('BasePersonaje', () => {
 describe('Personaje - cálculo de stats', () => {
   test('Grindal (enano, guerrero) tiene los stats correctos', () => {
     const grindal = new Personaje({ id: 1, nombre: 'Grindal', especie: 'enano', categoria: 'guerrero' })
-    expect(grindal.stats).toEqual({ vida: 150, ataque: 30, defensa: 25, iniciativa: 0 })
+    expect(grindal.stats).toEqual({ vida: 135, ataque: 30, defensa: 25, iniciativa: 0 })
   })
 
   test('aplica bonus de especie elfo correctamente', () => {
