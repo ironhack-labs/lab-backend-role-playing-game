@@ -1,0 +1,6 @@
+{"id":1,"nombre":"Aldric","especie":"humano","categoria":"mago","stats":{"vida":90,"ataque":35,"defensa":0,"iniciativa":15},"victorias":16,"derrotas":14}
+{"id":2,"nombre":"Cain","especie":"humano","categoria":"guerrero","stats":{"vida":130,"ataque":25,"defensa":15,"iniciativa":10},"victorias":6,"derrotas":6}
+{"id":3,"nombre":"Lyshara","especie":"elfo","categoria":"explorador","stats":{"vida":100,"ataque":30,"defensa":5,"iniciativa":30},"victorias":1,"derrotas":13}
+{"id":4,"nombre":"Halvard","especie":"enano","categoria":"explorador","stats":{"vida":130,"ataque":25,"defensa":20,"iniciativa":15},"victorias":7,"derrotas":8}
+{"id":5,"nombre":"Broka","especie":"enano","categoria":"mago","stats":{"vida":110,"ataque":40,"defensa":10,"iniciativa":5},"victorias":7,"derrotas":1}
+{"id":6,"nombre":"Nimue","especie":"elfo","categoria":"guerrero","stats":{"vida":120,"ataque":35,"defensa":10,"iniciativa":15},"victorias":12,"derrotas":7}
